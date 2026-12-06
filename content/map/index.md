@@ -4,7 +4,7 @@ showPagination: false
 showDate: true
 date: 2026-01-20
 showDateUpdated: true
-lastmod: 2026-08-18
+lastmod: 2026-08-27
 showReadingTime: false
 showWordCount: false
 ---
@@ -20,8 +20,8 @@ Eine Reise die ist lustig, eine Reise die ist schön, dabei kann aber auch manch
 ### 2026
 
 {{< timeline >}}
-{{< timelineItem icon="location-dot" header="Tajikistan 🇹🇯" subheader="17.08.2026 ➜ ???">}}
-📍 Khujand
+{{< timelineItem icon="location-dot" header="Tajikistan 🇹🇯" subheader="17.08.2026 ➜ 27.08.2026 "badge="10 Tage">}}
+📍 Khujand · Iskanderkul · Duschanbe · Pamir Highway · Murghab
 {{< /timelineItem >}}
 {{< timelineItem icon="location-dot" header="Kirgistan 🇰🇬" subheader="03.08.2026 ➜ 17.08.2026" badge="14 Tage" >}}
 📍 Karakol · Issuk Kul · Bischkek · Torkent · Osch
