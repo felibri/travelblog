@@ -1,0 +1,12 @@
+{
+    "type": "Feature",
+    "properties": {
+      "kind": "article",
+      "title": "Reflexion Zentralasien",
+      "url": "/posts/tajikistan/20260901_centralasia/"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [68.790494,38.594691]
+    }
+  }
