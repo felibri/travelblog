@@ -15,7 +15,7 @@ Einige internationale Symbole helfen einem den Status eines Landes zwischen _Dem
 {{< /alert >}}
 
 ## Khujand - Seidenstraße 2.0
-Nach unserer langen hochspontanen [Odyssee vom Vortag](http://127.0.0.1:1313/posts/tajikistan/20260819_khujand/), galt es am nächsten Morgen nach dem Frühstück zunächst einmal zu erkunden, wo wir denn überhaupt gelandet waren: Wie sich herausstellte, tatsächlich in unmittelbarer Nähe eines großen Basares. Hier deckten wir uns mit mehreren Kilo Gurken und Tomaten sowie leckerem Brot ein. Die unerwartet großen Mengen beruhten auf einem klassischen Missverständnis: Wir bestellten so-und-so-viel Gramm, bekamen aber für so-und-so-viel Somoni. Nun, wir hatten sowieso keine Kochmöglichkeit und somit war das Gericht einer weiteren Woche wohl gesetzt: ein Hoch auf Tomaten-Gurken-Salat. 🍅🥒🥗
+Nach unserer langen hochspontanen [Odyssee vom Vortag](/posts/tajikistan/20260819_khujand/), galt es am nächsten Morgen nach dem Frühstück zunächst einmal zu erkunden, wo wir denn überhaupt gelandet waren: Wie sich herausstellte, tatsächlich in unmittelbarer Nähe eines großen Basares. Hier deckten wir uns mit mehreren Kilo Gurken und Tomaten sowie leckerem Brot ein. Die unerwartet großen Mengen beruhten auf einem klassischen Missverständnis: Wir bestellten so-und-so-viel Gramm, bekamen aber für so-und-so-viel Somoni. Nun, wir hatten sowieso keine Kochmöglichkeit und somit war das Gericht einer weiteren Woche wohl gesetzt: ein Hoch auf Tomaten-Gurken-Salat. 🍅🥒🥗
 
 Direkt hinter dem Markt begann mit einer blau gekachelten Moschee das historische Stadtzentrum. Dieses wirkte durchaus modern, hatte aber hier und da auch alte Gebäude und viele kleine Geschäfte. Beim Schlendern durch die belebten Gassen fielen wir offensichtlich auf und wurden oft von jugendlichen Männern angesprochen. Ihr Tonfall war stets höflich, und ihre Englischkenntnisse reichten gerade, um unsere Herkunft zu erfahren und Unterstützung anzubieten. Die restliche Konversation konnten wir dann zu Teilen in Russisch bestreiten, auch wenn dieses hier deutlich weniger gesprochen wird als in den bisherigen _Tans_.
 
@@ -179,5 +179,3 @@ Mit einem Mal waren wir vom "Mitten im Nichts" wieder in der "Zivilisation" ange
 {{< /gallery >}}
 ## Wo die Wildnis plötzlich endet
 An der Grenze selbst ging es zunächst durch Baracken der tadschikischen Grenzkontrolle, gekennzeichnet durch karge Räume mit einem einfachen feuerbetriebenen Ofen, einem herzlichen Getümmel, gepaart mit der Ungeduld der LKW Fahrer die hier mit minimalen hygienische Einrichtungen schon eine Woche+ ausgeharrt hatten. Und dann, ein paar Meter weiter hinter der extrem gut gesicherten Grenze, waren wir plötzlich zurück in der modernen Zivilisation: Asphalt, Internetempfang, Kameras,... China. Doch mehr dazu steht dann auf einem anderen Blatt...
-
-
